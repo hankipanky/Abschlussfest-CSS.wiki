@@ -1,4 +1,4 @@
-[Startseite](https://github.com/hankipanky/Abschlussfest-CSS/wiki)
+[Startseite][home]
 
 [Programm](https://github.com/hankipanky/Abschlussfest-CSS/wiki/Programm)
 [Organisatorisches](https://github.com/hankipanky/Abschlussfest-CSS/wiki/Organisatorisches)
