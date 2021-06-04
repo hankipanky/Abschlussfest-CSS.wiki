@@ -1,3 +1,5 @@
+![Image](https://carlsonnenschein-schule.de/wp-content/uploads/2017/09/Home-1-1024x683.png)
+
 Hier findet ihr Infos zur Organisation des Abschlussfestes der Klasse 4c.
 
 ## Termin & Ort
