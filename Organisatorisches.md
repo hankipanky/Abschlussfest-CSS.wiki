@@ -12,11 +12,14 @@
 
 * Aus den OGS-Räumen kann Strom (3kW, normale Haushaltssteckdose) bereitgestellt werden.
 * Verlängerungskabel werden benötigt.
+  * Henning: 20m Kabeltrommel, 10m Verlängerung
 
 ## Buffet, Grill
 
 * Biergarten-Tische, ggfs mit Pavillon für das Buffet
 * Gas- oder Elektrogrills sind erlaubt. Grills sollen nicht unter Vordächern aufgebaut werden.
+  * Bert organisiert zwei Gasgrills.
+  * Henning bringt die Grills Samstag (vormittag?) mit dem Bulli zur Schule; Sonntag abend zurück.
 * Nahrungsmittel und Getränke können im Kühlraum der Schule untergebracht werden. Mögliche Anlieferung Samstag vormittag.
 
 ## Abfallentsorgung
