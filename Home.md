@@ -24,17 +24,31 @@ Die [Corona-Schutzverordnung](https://corona.duesseldorf.de/media/pages/zielgrup
 
 > 9. bis einschließlich 11. Juli 2021 ausschließlich interne und jeweils einmalige, selbst organisierte Feste von Schulabgangsklassen oder -jahrgängen außerhalb von Schulanlagen und Schulgebäuden mit Negativtestnachweis und ohne Einhaltung des Mindestabstands unter Sicherstellung der einfachen Rückverfolgbarkeit, wenn durch besondere Maßnahmen gewährleistet ist, dass an diesen Veranstaltungen ausschließlich die Mitglieder der jeweiligen Abschlussklasse oder des jeweiligen Abschlussjahrgangs teilnehmen, wobei die zuständige Behörde über die Veranstaltung mindestens zwei Werktage vor der Veranstaltung zu informieren ist,
 
-### Inzidenzstufe II (35,1 - 50)
+### Inzidenzstufe II (35,1 - 50) ✅ AKTUELLE STUFE ✅
 
 > (3) In Kreisen und kreisfreien Städten der Inzidenzstufe 2 sind zusätzlich zulässig:
 
 > 2. private Veranstaltungen – mit Ausnahme von Partys und vergleichbaren Feiern – mit bis zu 100 Gästen im Freien und bis zu 50 Gästen in Innenräumen, jeweils mit Negativtestnachweis und sichergestellter einfacher Rückverfolgbarkeit, wobei die Pflicht zum Tragen einer Maske im Außenbereich und mit Sicherstellung der besonderen Rückverfolgbarkeit auch an Tischen im Innenbereich entfällt.
 
+### Inzidenzstufe I (<35)
+
+> (4) In Kreisen und kreisfreien Städten der Inzidenzstufe 1 sind zusätzlich zulässig:
+
+> 1. die nach Absatz 3 zulässigen Veranstaltungen im Freien unter Einhaltung der übrigen Voraussetzungen auch ohne Negativtestnachweis,
+
+> 3. private Veranstaltungen auch mit bis zu 250 Gästen im Freien und bis zu 100 Gästen in Innenräumen, jeweils mit Negativtestnachweis und sichergestellter einfacher Rückverfolgbarkeit, wobei die Pflicht zum Tragen einer Maske im Außenbereich und mit Sicherstellung der besonderen Rückverfolgbarkeit auch an Tischen im Innenbereich entfällt,
+
 ### Konsequenz
 
-[Aktuell](https://corona.duesseldorf.de/schnell/aktuelle-regeln) ist Düsseldorf in Inzidenzstufe III. 
+[Aktuell](https://corona.duesseldorf.de/schnell/aktuelle-regeln) ist Düsseldorf in Inzidenzstufe II. 
 
-* An der Feier können nur die Schulkinder und Mitarbeiter der Schule teilnehmen.
+* An der Feier können bis zu 100 Personen teilnehmen.
+  * 10 Mitarbeiter der Schule
+  * 30 Kinder
+  * Pro Kind max 2 weitere Personen
+  * ggfs Doodle-Abfrage kurz vorher starten
+* Ein negativer gültiger Schnelltest ist erforderlich.
+* Einfache Rückverfolgbarkeit: Name, Adresse, Telefonnummer, Email-Adresse müssen erfasst werden.
 
 [Todo: Aktuell halten](https://github.com/hankipanky/Abschlussfest-CSS/issues/1)
 
