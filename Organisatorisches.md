@@ -29,3 +29,10 @@
 ## Besteck, Teller, Gläser
 
 * Soll jede Familie selber mitbringen.
+
+## Geschenke
+
+* Heike organisiert Geschenke:
+  * Flasche + Etikett für Fachlehrer, Inga, Vera. Heike kümmert sich dadrum.
+  * Frau Windbergs
+* Tina: Geschenk für Heike
