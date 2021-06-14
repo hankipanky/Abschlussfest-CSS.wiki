@@ -36,3 +36,9 @@
   * Flasche + Etikett für Fachlehrer, Inga, Vera. Heike kümmert sich dadrum.
   * Frau Windbergs
 * Tina: Geschenk für Heike
+
+## Spiele und Programmpunkte
+
+* Bert und Henning: Ansprache zur Eröffnung
+* Barbara: Schnitzeljagd
+
