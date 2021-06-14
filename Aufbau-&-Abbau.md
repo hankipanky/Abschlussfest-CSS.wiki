@@ -1,3 +1,9 @@
+## Wer macht mit?
+
+* Irena
+* Sven
+* Henning
+
 ## Aufbau
 
 _TODO_
