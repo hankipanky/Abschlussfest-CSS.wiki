@@ -10,3 +10,6 @@ Danach offen:
 * Spiele
 * Schnitzeljagd
 * Grillen & Buffet
+
+Später:
+* Eiswagen
