@@ -6,10 +6,14 @@
 * Grillgut
   * Würstchen
   * Ketchup, Senf, Currysauce
+  * Personenzahl * 1,5
 * Brötchen
+  * Personenzahl * 1,5
 * Snacks
   * Chips, Salzstangen
   * Gummibärchen
+* Kloreiniger, Lappen
+
 
 ## Durch Eltern organisiert
 
