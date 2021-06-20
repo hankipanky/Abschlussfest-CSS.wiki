@@ -8,9 +8,6 @@ Hier findet ihr Infos zur Organisation des Abschlussfestes der Klasse 4c.
 
 Die Feier findet möglicherweise am Sonntag 27. Juni, 14:00h - 18:00h auf dem Schulhof der Carl-Sonnenschein-Schule statt. Der Schulhof kann über das Tor an der [Altdorferstraße](https://www.google.de/maps/place/51%C2%B014'37.0%22N+6%C2%B049'07.7%22E/@51.2436068,6.8182575,19z/data=!3m1!4b1!4m6!3m5!1s0x0:0x0!7e2!8m2!3d51.2436057!4d6.8188058) betreten werden. Der Eingang zum Schulgebäude ist geschlossen.
 
-**Update 14.06. :**
-Im Moment ist noch nicht klar, ob das Ministerium für Schule und Bildung eine derartige Feier auf Schulgeländen zulässt. Eine entsprechende [Schulmail](https://www.schulministerium.nrw/09062021-veranstaltungen-zur-verabschiedung-aus-der-schuleabschlussfeiern) ist nicht wirklich hilfreich: von der Schule verantwortete Feiern sind zwar zulässig, private Veranstaltungen auf dem Schulgelände allerdings nicht. Ebenso wurde Frau Hachmöller gewarnt, dass es noch keine Freigabe seitens des MSB gibt. Möglicherweise müssen wir daher umplanen und uns auf einem Spielplatz im Wald treffen.
-
 ## Haftung
 
 Das Abschlussfest ist eine **private Veranstaltung** der Elternschaft. Die Durchführung auf dem Schulgelände wird **von der Schule geduldet**. Es gilt **private Haftung**, sowohl bzgl möglicher Verletzungen als auch gegenüber dem Eigentum der Schule.
@@ -46,7 +43,7 @@ Die [Corona-Schutzverordnung](https://corona.duesseldorf.de/media/pages/zielgrup
 [Aktuell](https://corona.duesseldorf.de/schnell/aktuelle-regeln) ist Düsseldorf in Inzidenzstufe I. 
 
 * An der Feier können bis zu 250 Personen teilnehmen.
-* *Vermutlich:* Ein negativer gültiger Schnelltest ist erforderlich.
+* Anforderung der Schulde: Ein negativer gültiger Schnelltest ist erforderlich.
 * Einfache Rückverfolgbarkeit: Name, Adresse, Telefonnummer, Email-Adresse müssen erfasst werden.
 
 [Todo: Aktuell halten](https://github.com/hankipanky/Abschlussfest-CSS/issues/1)
