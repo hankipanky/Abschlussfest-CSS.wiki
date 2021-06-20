@@ -1,3 +1,7 @@
+## Teilnehmer
+
+Ca 40 Kinder, 40 Erwachsene
+
 ## Toiletten
 
 * Vom Schulhof erreichbare Toiletten werden vom Hausmeister aufgeschlossen.
