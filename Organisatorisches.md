@@ -1,6 +1,7 @@
 ## Teilnehmer
 
-Ca 40 Kinder, 40 Erwachsene
+* Ca 40 Kinder, 40 Erwachsene
+* 10 Lehrer
 
 ## Toiletten
 
