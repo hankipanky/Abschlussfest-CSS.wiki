@@ -7,8 +7,15 @@
 4. Ansprache Frau Ponturo 
 
 Danach offen:
-* Spiele
-* Schnitzeljagd
+* Spiele Kinder gegen Eltern bzw Lehrer
+  * Hula-Hoop
+  * Sackhüpfen
+  * Dosenwerfen
+  * Kegeln
+  * An jeder Station: Kinder gegen Eltern, Gewinner werden gezählt, 
+  * Am Ende Auswertung (Es gewinnen natürlich die Kinder)
+  * Bert: Auswertungszettel erstellen
+* Barbara: Schnitzeljagd
 * Grillen & Buffet
 
 Später:
