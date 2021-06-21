@@ -16,6 +16,14 @@ Jede Familie bringt bitte mit:
 1. Geschirr, Besteck, Becher
 1. ggfs versprochenes Essen
 
+## Doodle, oder: Wer macht was?
+
+Hier nochmal die zentralen Doodle-Listen:
+
+* Teilnehmer: https://doodle.com/poll/pg5w9anbaxs6v3n5
+* Essen: https://doodle.com/poll/h53ysv2wxc6swgts
+* Mithelfen: https://doodle.com/poll/hyey6q7xveanysv3
+
 ## Haftung
 
 Das Abschlussfest ist eine **private Veranstaltung** der Elternschaft. Die Durchführung auf dem Schulgelände wird **von der Schule geduldet**. Es gilt **private Haftung**, sowohl bzgl möglicher Verletzungen als auch gegenüber dem Eigentum der Schule.
