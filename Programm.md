@@ -1,4 +1,4 @@
-1. Eröffnung der Feier (Bert, Henning)
+1. 14:00h: Eröffnung der Feier (Bert, Henning)
 1. Ansprache Frau Windbergs
 1. Überreichen von Geschenken
     * Fachlehrer
@@ -14,7 +14,8 @@
     * An jeder Station: Kinder gegen Eltern, Gewinner werden gezählt, 
 1. Grillen & Buffet
 1. Ansprache Frau Ponturo 
-1. Auswertung & Verabschiedung
+1. Auswertung
+1. spätestens 18:00h: Verabschiedung
 
 Zwischendrin:
 * Eiswagen
