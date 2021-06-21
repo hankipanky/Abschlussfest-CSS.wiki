@@ -1,5 +1,7 @@
 ## Teilnehmer
 
+https://doodle.com/poll/pg5w9anbaxs6v3n5
+
 * Ca 50 Kinder, 50 Erwachsene
 * 10 Lehrer
 
