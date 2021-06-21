@@ -8,6 +8,14 @@ Hier findet ihr Infos zur Organisation des Abschlussfestes der Klasse 4c.
 
 Die Feier findet möglicherweise am Sonntag 27. Juni, 14:00h - 18:00h auf dem Schulhof der Carl-Sonnenschein-Schule statt. Der Schulhof kann über das Tor an der [Altdorferstraße](https://www.google.de/maps/place/51%C2%B014'37.0%22N+6%C2%B049'07.7%22E/@51.2436068,6.8182575,19z/data=!3m1!4b1!4m6!3m5!1s0x0:0x0!7e2!8m2!3d51.2436057!4d6.8188058) betreten werden. Der Eingang zum Schulgebäude ist geschlossen.
 
+## Mitbringen
+
+Jede Familie bringt bitte mit:
+
+1. Negativer Schnelltest-Nachweis
+1. Geschirr, Besteck, Becher
+1. ggfs versprochenes Essen
+
 ## Haftung
 
 Das Abschlussfest ist eine **private Veranstaltung** der Elternschaft. Die Durchführung auf dem Schulgelände wird **von der Schule geduldet**. Es gilt **private Haftung**, sowohl bzgl möglicher Verletzungen als auch gegenüber dem Eigentum der Schule.
