@@ -17,6 +17,8 @@
 * Brötchen abholen
 * Nach der Feier: Grills und Leergut in den Bus stellen
 
+Doodle Link für Mithelfer: https://doodle.com/poll/hyey6q7xveanysv3
+
 ### Aufbau (ab 12:00h)
 
 * "Empfang" aufbauen
