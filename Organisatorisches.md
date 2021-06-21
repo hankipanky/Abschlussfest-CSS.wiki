@@ -1,6 +1,6 @@
 ## Teilnehmer
 
-* Ca 40 Kinder, 40 Erwachsene
+* Ca 50 Kinder, 50 Erwachsene
 * 10 Lehrer
 
 ## Toiletten
@@ -24,12 +24,12 @@
 * Biergarten-Tische, ggfs mit Pavillon für das Buffet
 * Gas- oder Elektrogrills sind erlaubt. Grills sollen nicht unter Vordächern aufgebaut werden.
   * Bert organisiert zwei Gasgrills.
-  * Henning bringt die Grills Samstag (vormittag?) mit dem Bulli zur Schule; Sonntag abend zurück.
-* Nahrungsmittel und Getränke können im Kühlraum der Schule untergebracht werden. Mögliche Anlieferung Samstag vormittag.
+  * Henning bringt die Grills Freitag nachmittag mit dem Bulli zur Schule; Sonntag abend zurück.
+* Nahrungsmittel und Getränke können im Kühlraum der Schule untergebracht werden. Anlieferung Freitag nachmittag.
 
 ## Abfallentsorgung
 
-* Unklar, ob zentral über die Schule oder privat.
+* Mülltonnen der Schule können verwendet werden.
 
 ## Besteck, Teller, Gläser
 
