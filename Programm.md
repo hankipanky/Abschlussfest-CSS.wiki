@@ -4,15 +4,14 @@
     * Fachlehrer
     * Heike
     * Buch-Team
-1. Spiele Kinder gegen Eltern bzw Lehrer https://doodle.com/poll/hyey6q7xveanysv3
+1. Übergabe der Abschlussbücher
+1. Offene Spiele "Kinder gegen Eltern bzw Lehrer"
     * Hula-Hoop
     * Sackhüpfen
     * Dosenwerfen
     * Kegeln
+    * Schnitzeljagd
     * An jeder Station: Kinder gegen Eltern, Gewinner werden gezählt, 
-    * Am Ende Auswertung (Es gewinnen natürlich die Kinder)
-    * Bert: Auswertungszettel erstellen
-1. Barbara: Schnitzeljagd
 1. Grillen & Buffet
 1. Ansprache Frau Ponturo 
 1. Auswertung & Verabschiedung
