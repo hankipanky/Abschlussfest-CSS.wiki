@@ -19,3 +19,5 @@
 
 * mehrere Salate, Nudelsalate
 * mehrere Kuchen, Kekse
+
+https://doodle.com/poll/h53ysv2wxc6swgts
